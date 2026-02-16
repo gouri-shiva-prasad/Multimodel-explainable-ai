@@ -1,0 +1,58 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Environment files
+.env
+.python-version
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+coverage.*
+htmlcov/
+
+# Type checkers / linters / caches
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.cache/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Large model files (>50MB) - Download separately
+models/best_ehr_model.pkl
+models/ecg_model.h5
+models/ecg_efficientnet.h5
+models/best_ehr_transformer.h5
+
+# Large Dataset Directories (>100MB)
+ecg/MAIN_ECG_DATA/
